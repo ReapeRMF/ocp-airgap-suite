@@ -1,0 +1,15 @@
+[submodule "btb-public"]
+	path = btb-public
+	url = https://github.com/ReapeRMF/btb-public.git
+[submodule "ocp-metal-ui"]
+	path = ocp-metal-ui
+	url = https://github.com/ReapeRMF/ocp-metal-ui.git
+[submodule "ocp-bastion-bootc"]
+	path = ocp-bastion-bootc
+	url = https://github.com/ReapeRMF/ocp-bastion-bootc.git
+[submodule "ocp-virtual-metal-lab"]
+	path = ocp-virtual-metal-lab
+	url = https://github.com/ReapeRMF/ocp-virtual-metal-lab.git
+[submodule "ocp-airgap"]
+	path = ocp-airgap
+	url = https://github.com/ReapeRMF/ocp-airgap.git

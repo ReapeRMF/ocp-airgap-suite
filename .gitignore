@@ -1,0 +1,10 @@
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# macOS / editor clutter
+.DS_Store
+
+# Leftover staging dirs from an interrupted ./fetch-all.sh run
+.fetch-all.*
