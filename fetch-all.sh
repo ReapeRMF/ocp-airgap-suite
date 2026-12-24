@@ -21,11 +21,11 @@ readonly COMPONENTS=(
 
 component_ref() {
   case "$1" in
-    btb-public)            printf '%s\n' '4f3e5e0aa649939161980208060bf7cbc9b96542' ;;
-    ocp-airgap)            printf '%s\n' 'v1.0.0' ;;
-    ocp-metal-ui)          printf '%s\n' 'bd9780d3cc5fc64c4b71403d7201ef0f3608a372' ;;
-    ocp-bastion-bootc)     printf '%s\n' '2f2b2b417ceff3889c4978dc7c365949114390cb' ;;
-    ocp-virtual-metal-lab) printf '%s\n' '6e697182126bca1b463d1d3de0e5fd095dad8623' ;;
+    btb-public)            printf '%s\n' '601833739e9996381c304a307c18839db4aeaaf9' ;;
+    ocp-airgap)            printf '%s\n' '242ca93210362bc10c4858be98549be1b2b0c22d' ;;
+    ocp-metal-ui)          printf '%s\n' 'aa79617caca00a455d6645e4ebf182c3f33fe253' ;;
+    ocp-bastion-bootc)     printf '%s\n' 'e9e409ff03481af3fe0a859f7794f2a8b8aa1ff3' ;;
+    ocp-virtual-metal-lab) printf '%s\n' '0e65900590a99d6cb7de5876ff0b0096d7ac51bb' ;;
     *) return 1 ;;
   esac
 }
@@ -48,7 +48,7 @@ the submodules of this repo empty).
 
 Components (default: all five, in this order):
   btb-public            Kickstart bastion / USB drive builder
-  ocp-airgap            PXE hardware discovery + collector (pinned to v1.0.0)
+  ocp-airgap            PXE hardware discovery + collector
   ocp-metal-ui          Web UI (:3003) + PostgreSQL
   ocp-bastion-bootc     Image Mode (bootc) bastion prototype
   ocp-virtual-metal-lab KVM/libvirt virtual bare-metal lab

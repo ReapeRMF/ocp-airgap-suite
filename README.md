@@ -61,13 +61,13 @@ New to Git or Linux? The beginner [Field Handbook](https://github.com/ReapeRMF/o
 
 | Repository | Its one job | Pinned here at |
 | --- | --- | --- |
-| [ReapeRMF/btb-public](https://github.com/ReapeRMF/btb-public) | Kickstart bastion: builds the offline USB install drive that turns one machine into the bastion | `4f3e5e0` (main) |
-| [ReapeRMF/ocp-airgap](https://github.com/ReapeRMF/ocp-airgap) | PXE hardware discovery, hardware collector, preflight/status (`reapermf.ocp_discovery`), and the [Field Handbook](https://github.com/ReapeRMF/ocp-airgap/blob/v1.0.0/docs/FIELD_HANDBOOK.md) | **`v1.0.0`** (`97bc4ab`) |
-| [ReapeRMF/ocp-metal-ui](https://github.com/ReapeRMF/ocp-metal-ui) | Web UI on `:3003` with PostgreSQL as the single source of truth for discovered hardware and install jobs | `bd9780d` (main) |
-| [ReapeRMF/ocp-bastion-bootc](https://github.com/ReapeRMF/ocp-bastion-bootc) | Image Mode (`bootc`) bastion prototype: an alternative way to build the bastion | `2f2b2b4` (main) |
-| [ReapeRMF/ocp-virtual-metal-lab](https://github.com/ReapeRMF/ocp-virtual-metal-lab) | Virtual bare-metal lab for KVM/libvirt testing without physical servers | `6e69718` (main) |
+| [ReapeRMF/btb-public](https://github.com/ReapeRMF/btb-public) | Kickstart bastion: builds the offline USB install drive that turns one machine into the bastion | `6018337` (main) |
+| [ReapeRMF/ocp-airgap](https://github.com/ReapeRMF/ocp-airgap) | PXE hardware discovery, hardware collector, preflight/status (`reapermf.ocp_discovery`), and the [Field Handbook](https://github.com/ReapeRMF/ocp-airgap/blob/242ca93210362bc10c4858be98549be1b2b0c22d/docs/FIELD_HANDBOOK.md) | `242ca93` (main, after `v1.0.0`) |
+| [ReapeRMF/ocp-metal-ui](https://github.com/ReapeRMF/ocp-metal-ui) | Web UI on `:3003` with PostgreSQL as the single source of truth for discovered hardware and install jobs | `aa79617` (main) |
+| [ReapeRMF/ocp-bastion-bootc](https://github.com/ReapeRMF/ocp-bastion-bootc) | Image Mode (`bootc`) bastion prototype: an alternative way to build the bastion | `e9e409f` (main) |
+| [ReapeRMF/ocp-virtual-metal-lab](https://github.com/ReapeRMF/ocp-virtual-metal-lab) | Virtual bare-metal lab for KVM/libvirt testing without physical servers | `0e65900` (main) |
 
-Each component folder is pinned to the exact commit above. `fetch-all.sh` downloads the same pins. To get a newer version of one piece, clone that repository directly from its link.
+Each component folder is pinned to the exact commit above. The `ocp-airgap` pin is `main` just after the `v1.0.0` release: the same `v1.0.0` code plus the cross-repo docs links and a credential-hygiene fix. `fetch-all.sh` downloads the same pins. To get a newer version of one piece, clone that repository directly from its link.
 
 ## Guides
 
